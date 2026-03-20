@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=jiji-cat
+Description=Jiji from Kiki's Delivery Service
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/jiji-cat
+ScriptFile=/usr/share/plymouth/themes/jiji-cat/jiji-cat.script
